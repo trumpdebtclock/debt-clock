@@ -1,8 +1,8 @@
 {
-  "recordDate": "2026-12-03",
-  "recordAmount": 40809295870885.48,
-  "ratePerDay": 7941169273.153038,
-  "paceObservedDays": 90,
+  "recordDate": "2026-12-04",
+  "recordAmount": 40807695225550.5,
+  "ratePerDay": 7836314167.569197,
+  "paceObservedDays": 91,
   "baselineDate": "2025-01-17",
   "baselineAmount": 36206593315575.15,
   "marks": {
@@ -35,6 +35,6 @@
       "amount": 27751896236414.77
     }
   },
-  "fetchedAt": "2026-12-05T04:16:10.184Z",
+  "fetchedAt": "2026-12-08T06:44:51.809Z",
   "source": "U.S. Treasury Fiscal Data, Debt to the Penny"
 }
